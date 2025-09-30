@@ -1,0 +1,6 @@
+@PFinanceAPI_HostAddress = http://localhost:5062
+
+GET {{PFinanceAPI_HostAddress}}/Company/
+Accept: application/json
+
+###

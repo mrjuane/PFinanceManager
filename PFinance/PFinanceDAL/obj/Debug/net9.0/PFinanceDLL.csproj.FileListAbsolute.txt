@@ -1,0 +1,14 @@
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\bin\Debug\net9.0\PFinanceDLL.deps.json
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\bin\Debug\net9.0\PFinanceDLL.runtimeconfig.json
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\bin\Debug\net9.0\PFinanceDLL.dll
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\bin\Debug\net9.0\PFinanceDLL.pdb
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\PFinanceDLL.csproj.AssemblyReference.cache
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\PFinanceDLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\PFinanceDLL.AssemblyInfoInputs.cache
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\PFinanceDLL.AssemblyInfo.cs
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\PFinanceDLL.csproj.CoreCompileInputs.cache
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\PFinanceDLL.dll
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\refint\PFinanceDLL.dll
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\PFinanceDLL.pdb
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\PFinanceDLL.genruntimeconfig.cache
+D:\RepositoryPersonalProject\PFinanceManager\PFinance\PFinanceDAL\obj\Debug\net9.0\ref\PFinanceDLL.dll
